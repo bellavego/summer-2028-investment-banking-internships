@@ -1,14 +1,12 @@
 # Summer 2028 Investment Banking Internships
 
-**187 open roles at 35 employers** · updated December 23, 2026
+**187 open roles at 35 employers** · updated December 24, 2026
 
 Every summer 2028 investment banking summer analyst program posted so far, by bank and city. For current sophomores (class of 2029).
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships), a finance and law job board. ⭐ Star the repo to keep it handy.
 
 **Most openings right now:** BMO Capital Markets (27), Stifel (14), Piper Sandler (12), Guggenheim Securities (11), Lazard (11), Moelis (9), Citigroup (9), William Blair (9)
-
-**2 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships).
 
 **[Summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships)**: every bank and fund with a summer 2028 role on our board, with closing dates, pay and cities in one table.
 
@@ -40,8 +38,8 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | 2028 US Advisory Summer Analyst - NY, CHI, FL, LA, SF | NY | 2028 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2028-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
-| *Members only* | 2028 Investment Banking Summer Analyst Program Multiple Locations | New York +more | 2028 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2028-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
+| Perella Weinberg Partners | 2028 US Advisory Summer Analyst - NY, CHI, FL, LA, SF | NY | 2028 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/perella-weinberg-partners-2028-us-advisory-summer-analyst-ny-chi-fl-la-sf-609f505?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
+| [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) | 2028 Investment Banking Summer Analyst Program Multiple Locations | New York +more | 2028 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/raymond-james-2028-investment-banking-summer-analyst-program-multiple-locations-62276e0?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) | 2028 Summer Analyst - Private Capital Solutions | New York | 2028 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-private-capital-solutions-36fa403?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) | 2028 Summer Analyst - Strategic Advisory (New York) | New York | 2028 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-strategic-advisory-new-york-81ea6a2?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships) |
@@ -230,7 +228,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
