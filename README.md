@@ -2,7 +2,7 @@
 
 Summer 2028 investment banking summer analyst programs, by bank and city. For current sophomores (class of 2029).
 
-**187 open postings from 35 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships)
+**187 open postings from 35 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships)
 
 Jump to: [Closing soonest](#closing-soonest)
 
