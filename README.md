@@ -265,10 +265,10 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
 - [Quant Internships and New Grad Jobs 2027](../../../quant-internships-new-grad-2027)
 - [Real Estate Internships and Entry-Level Jobs](../../../real-estate-internships-entry-level)
+- [Summer 2027 Investment Banking Internships](../../../summer-2027-investment-banking-internships)
+- [Summer 2027 Real Estate Internships](../../../summer-2027-real-estate-internships)
+- [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
 - [Real Estate Finance Jobs](../../../real-estate-finance-jobs)
-- [Quant, Trading and Hedge Fund Jobs](../../../quant-trading-hedge-fund-jobs)
-- [Investment Banking Jobs](../../../investment-banking-jobs)
-- [New York City Finance Jobs](../../../nyc-finance-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
