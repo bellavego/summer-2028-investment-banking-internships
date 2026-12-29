@@ -2,7 +2,7 @@
 
 Summer 2028 investment banking summer analyst programs on our board, for current sophomores (class of 2029). It starts with what closes first, then shows every bank, then every role by city.
 
-**185 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships&utm_content=summer-2028-investment-banking-internships.top-search).
+**185 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships&utm_content=summer-2028-investment-banking-internships.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [Banks on this list (35)](#banks-on-this-list-35) · [New York (87)](#new-york-87) · [Chicago and Illinois (28)](#chicago-and-illinois-28) · [California (28)](#california-28) · [Texas (10)](#texas-10) · [Other states (33)](#other-states-33) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
