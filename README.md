@@ -6,6 +6,8 @@ Summer 2028 investment banking summer analyst programs on our board, for current
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships&utm_content=summer-2028-investment-banking-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the 29 newest roles here now ([titles](#new-in-the-last-3-days-29)).
 
+**Posted since Dec 30: 29 summer 2028 programs at 8 employers.** Truist Securities (11), Morgan Stanley (5), CIBC (4), Bank of America (3), Nomura (2), Wells Fargo (2), Capital One (1), SOLIC Capital (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships&utm_content=summer-2028-investment-banking-internships.top-opened).
+
 **Newest free jobs**
 
 - [2028 Capital Markets Advisory Summer Analyst - NY](https://www.bellavego.com/jobs/perella-weinberg-partners-2028-capital-markets-advisory-summer-analyst-ny-f449fcc?utm_source=github&utm_medium=list&utm_campaign=summer-2028-investment-banking-internships&utm_content=summer-2028-investment-banking-internships.top-free) · Perella Weinberg Partners · New York, NY · posted Dec 29
